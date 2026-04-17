@@ -61,3 +61,7 @@ function removeTransaction(id){
     transactions = transactions.filter(t => t.id !== id);
     updateUI();
 }
+function removeTransaction(id){
+    transactions = transactions.filter(t => t.id !== id);
+    updateUI();
+}
